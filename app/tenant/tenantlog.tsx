@@ -34,7 +34,7 @@ export default function TenantLogin() {
         </View>
 
         {/* Heading */}
-        <Text style={styles.title}>Tenant Login</Text>
+        <Text style={styles.title}>Tenant Login YES</Text>
         <Text style={styles.subtitle}>Enter your credentials to continue</Text>
 
         {/* Tenant ID Input */}
